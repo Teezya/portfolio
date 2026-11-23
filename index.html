@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f7f8f4" />
+  <meta name="description" content="Данил Сухомлинов — разработка сайтов, веб-сервисов и цифровых продуктов. Портфолио и контакты." />
+  <title>Данил Сухомлинов — Web Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="assets/thorn-mark.svg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-noise" aria-hidden="true"></div>
+  <header class="header" id="top">
+    <div class="container nav-wrap">
+      <a class="brand brand-symbol-only" href="#top" aria-label="На главную"><img class="brand-symbol" src="assets/thorn-mark.svg" alt="" /></a>
+      <nav class="nav" id="nav">
+        <a href="#services" data-ru="Услуги" data-en="Services">Услуги</a>
+        <a href="#work" data-ru="Работы" data-en="Work">Работы</a>
+        <a href="#about" data-ru="Обо мне" data-en="About">Обо мне</a>
+        <a href="#contact" data-ru="Контакты" data-en="Contact">Контакты</a>
+      </nav>
+      <div class="nav-right">
+        <button class="lang" id="langToggle" aria-label="Switch language">EN</button>
+        <a class="nav-contact" href="#contact"><span data-ru="Обсудить проект" data-en="Start a project">Обсудить проект</span><b>↗</b></a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Открыть меню" aria-expanded="false"><i></i><i></i></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="hero-copy reveal">
+        <div class="status"><span class="status-dot"></span><span data-ru="Открыт к новым проектам" data-en="Available for new projects">Открыт к новым проектам</span></div>
+        <p class="eyebrow" data-ru="ПРИВЕТ, Я ДАНИЛ — WEB DEVELOPER" data-en="HI, I'M DANIL — WEB DEVELOPER">ПРИВЕТ, Я ДАНИЛ — WEB DEVELOPER</p>
+        <h1 data-ru="Создаю цифровые<br><em>решения для ваших идей.</em>" data-en="Building digital<br><em>experiences for your ideas.</em>">Создаю цифровые<br><em>решения для ваших идей.</em></h1>
+        <p class="hero-text" data-ru="Разрабатываю сайты, веб-сервисы и приложения. Помогаю превратить задумку в понятный, удобный и работающий цифровой продукт." data-en="I build websites, web services and apps — turning ideas into clear, useful and working digital products.">Разрабатываю сайты, веб-сервисы и приложения. Помогаю превратить задумку в понятный, удобный и работающий цифровой продукт.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact"><span data-ru="Обсудить вашу идею" data-en="Let's discuss your idea">Обсудить вашу идею</span><b>↗</b></a>
+          <a class="text-link" href="#work"><span data-ru="Смотреть работы" data-en="Explore my work">Смотреть работы</span><b>↓</b></a>
+        </div>
+        <div class="hero-meta"><span>01 <i>/</i> 03</span><span class="meta-line"></span><span data-ru="ВЕБ · ПРОДУКТ · РАЗРАБОТКА" data-en="WEB · PRODUCT · DEVELOPMENT">ВЕБ · ПРОДУКТ · РАЗРАБОТКА</span></div>
+      </div>
+      <div class="hero-visual reveal delay-2">
+        <div class="portrait-frame"><img src="assets/danil-photo.jpg" alt="Данил — разработчик" class="portrait"></div>
+        <div class="portrait-outline"></div>
+        <div class="floating-note note-top"><span class="note-icon">✳</span><span><b data-ru="Внимание к деталям" data-en="Attention to detail">Внимание к деталям</b><small data-ru="От идеи до запуска" data-en="From idea to launch">От идеи до запуска</small></span></div>
+        <div class="floating-note note-bottom"><span class="online-indicator"></span><span><b>React · Node.js</b><small data-ru="Мой рабочий стек" data-en="My tech stack">Мой рабочий стек</small></span></div>
+        <span class="visual-caption">DANIL SUKHOMLINOV / 2026</span>
+      </div>
+      <div class="hero-scroll"><span data-ru="ЛИСТАЙТЕ, ЧТОБЫ УЗНАТЬ БОЛЬШЕ" data-en="SCROLL TO EXPLORE">ЛИСТАЙТЕ, ЧТОБЫ УЗНАТЬ БОЛЬШЕ</span><span class="scroll-line"></span></div>
+    </section>
+
+    <section class="services section" id="services">
+      <div class="container">
+        <div class="section-head reveal"><div><span class="kicker">01 / WHAT I DO</span><h2 data-ru="Чем могу <em>помочь</em>" data-en="What I can <em>build</em>">Чем могу <em>помочь</em></h2></div><p data-ru="От небольшого сайта до веб-сервиса с личным кабинетом. Подбираю решение под задачу, а не наоборот." data-en="From a simple website to a web platform with user accounts. The solution starts with your actual needs.">От небольшого сайта до веб-сервиса с личным кабинетом. Подбираю решение под задачу, а не наоборот.</p></div>
+        <div class="service-grid">
+          <article class="service-card reveal"><div class="service-top"><span class="service-number">01</span><span class="service-icon">↗</span></div><h3 data-ru="Сайты под ключ" data-en="Websites">Сайты под ключ</h3><p data-ru="Лендинги, сайты компаний, портфолио и каталоги. Адаптивный дизайн для телефона и компьютера." data-en="Landing pages, company websites, portfolios and catalogs. Responsive on mobile and desktop.">Лендинги, сайты компаний, портфолио и каталоги. Адаптивный дизайн для телефона и компьютера.</p><div class="service-tags"><span>HTML / CSS</span><span>React</span><span>TypeScript</span></div></article>
+          <article class="service-card reveal delay-1"><div class="service-top"><span class="service-number">02</span><span class="service-icon">⌘</span></div><h3 data-ru="Веб-сервисы" data-en="Web applications">Веб-сервисы</h3><p data-ru="Личные кабинеты, формы заявок, панели администратора, системы учёта и онлайн-платформы." data-en="User accounts, request forms, admin panels, management systems and online platforms.">Личные кабинеты, формы заявок, панели администратора, системы учёта и онлайн-платформы.</p><div class="service-tags"><span>Node.js</span><span>PHP</span><span>Databases</span></div></article>
+          <article class="service-card reveal delay-2"><div class="service-top"><span class="service-number">03</span><span class="service-icon">▣</span></div><h3 data-ru="Мобильные приложения" data-en="Mobile apps">Мобильные приложения</h3><p data-ru="Проработка интерфейсов и разработка приложений для Android. Прототипы и MVP для проверки идей." data-en="Interface design and Android app development. Prototypes and MVPs to validate ideas.">Проработка интерфейсов и разработка приложений для Android. Прототипы и MVP для проверки идей.</p><div class="service-tags"><span>Flutter</span><span>Dart</span><span>Firebase</span></div></article>
+          <article class="service-card reveal"><div class="service-top"><span class="service-number">04</span><span class="service-icon">⌁</span></div><h3 data-ru="Автоматизация и интеграции" data-en="Automation & integrations">Автоматизация и интеграции</h3><p data-ru="Подключение API, работа с данными, уведомления и упрощение повторяющихся процессов." data-en="API integrations, data workflows, notifications and automation of repetitive tasks.">Подключение API, работа с данными, уведомления и упрощение повторяющихся процессов.</p><div class="service-tags"><span>REST API</span><span>MongoDB</span><span>MySQL</span></div></article>
+        </div>
+        <div class="service-note reveal"><span class="note-star">✳</span><p data-ru="Есть идея, но пока не понимаете, как её реализовать? Напишите — вместе определим подходящий формат и объём первой версии." data-en="Have an idea but not sure how to build it? Tell me about it and we'll define the right format for the first version.">Есть идея, но пока не понимаете, как её реализовать? Напишите — вместе определим подходящий формат и объём первой версии.</p><a href="#contact" aria-label="Связаться">↗</a></div>
+      </div>
+    </section>
+
+    <section class="work section" id="work">
+      <div class="container">
+        <div class="section-head reveal"><div><span class="kicker">02 / SELECTED WORK</span><h2 data-ru="Избранные <em>проекты</em>" data-en="Selected <em>projects</em>">Избранные <em>проекты</em></h2></div><p data-ru="Учебные и самостоятельные проекты, на которых я развиваю навыки интерфейсной и серверной разработки." data-en="Personal and learning projects where I develop my frontend and backend skills.">Учебные и самостоятельные проекты, на которых я развиваю навыки интерфейсной и серверной разработки.</p></div>
+        <div class="work-grid">
+          <article class="work-card work-feature reveal"><a class="work-image" href="https://github.com/Teezya/teezya.github.io" target="_blank" rel="noreferrer"><img src="assets/atelier.jpg" alt="Концепт сайта-каталога одежды Atelier"><span class="image-overlay"><b data-ru="Открыть GitHub" data-en="View on GitHub">Открыть GitHub</b><i>↗</i></span></a><div class="work-info"><div><span class="work-type">01 / E-COMMERCE · HTML & CSS</span><h3 data-ru="Каталог одежды" data-en="Fashion catalog">Каталог одежды</h3></div><a class="round-arrow" href="https://github.com/Teezya/teezya.github.io" target="_blank" rel="noreferrer" aria-label="GitHub">↗</a></div><p data-ru="Учебный веб-сайт с каталогом товаров и отдельными страницами интерфейса. В репозитории — разметка, стили и материалы проекта." data-en="A learning website with a product catalog and separate interface pages. The repository contains markup, styles and project assets.">Учебный веб-сайт с каталогом товаров и отдельными страницами интерфейса. В репозитории — разметка, стили и материалы проекта.</p><div class="work-tags"><span>HTML</span><span>CSS</span><span>Responsive UI</span></div></article>
+          <article class="work-card reveal delay-1"><a class="work-image" href="https://github.com/Teezya/Qolday" target="_blank" rel="noreferrer"><img src="assets/qolday.jpg" alt="Концепция приложения Qolday"><span class="image-overlay"><b data-ru="Открыть GitHub" data-en="View on GitHub">Открыть GitHub</b><i>↗</i></span></a><div class="work-info"><div><span class="work-type">02 / MOBILE CONCEPT</span><h3>Qolday</h3></div><a class="round-arrow" href="https://github.com/Teezya/Qolday" target="_blank" rel="noreferrer" aria-label="GitHub">↗</a></div><p data-ru="Концепция цифровой платформы поддержки студентов: социальные возможности, заявки и информация о доступной помощи." data-en="A concept for a student support platform: social opportunities, applications and information about available assistance.">Концепция цифровой платформы поддержки студентов: социальные возможности, заявки и информация о доступной помощи.</p><div class="work-tags"><span>Mobile UI</span><span>Firebase</span><span>Concept</span></div></article>
+          <article class="work-card work-wide reveal"><a class="work-image" href="https://github.com/Teezya/modo-testing-site" target="_blank" rel="noreferrer"><img src="assets/modo-testing.jpg" alt="Концепция образовательной платформы Modo Testing"><span class="image-overlay"><b data-ru="Открыть GitHub" data-en="View on GitHub">Открыть GitHub</b><i>↗</i></span></a><div class="work-info"><div><span class="work-type">03 / EDUCATION PLATFORM</span><h3>Modo Testing</h3></div><a class="round-arrow" href="https://github.com/Teezya/modo-testing-site" target="_blank" rel="noreferrer" aria-label="GitHub">↗</a></div><p data-ru="Веб-платформа для прохождения тестов и просмотра результатов. Проект предусматривает пользовательскую часть и административные сценарии." data-en="A web platform for taking tests and viewing results, with user-facing flows and administrative tools.">Веб-платформа для прохождения тестов и просмотра результатов. Проект предусматривает пользовательскую часть и административные сценарии.</p><div class="work-tags"><span>React</span><span>Node.js</span><span>MongoDB</span></div></article>
+        </div>
+        <p class="disclaimer reveal" data-ru="Изображения в карточках — презентационные визуализации проектов. Они помогают показать направление и идею интерфейса и не являются скриншотами работающих продуктов." data-en="Images in the cards are presentation mockups that illustrate each project's direction and interface concept; they are not screenshots of live products.">Изображения в карточках — презентационные визуализации проектов. Они помогают показать направление и идею интерфейса и не являются скриншотами работающих продуктов.</p>
+        <a class="github-line reveal" href="https://github.com/Teezya" target="_blank" rel="noreferrer"><span data-ru="Больше экспериментов и исходного кода — на GitHub" data-en="More experiments and source code on GitHub">Больше экспериментов и исходного кода — на GitHub</span><b>github.com/Teezya ↗</b></a>
+      </div>
+    </section>
+
+    <section class="about section" id="about"><div class="container about-layout"><div class="about-title reveal"><span class="kicker">03 / A LITTLE ABOUT ME</span><h2 data-ru="Разработка<br>с интересом<br><em>к деталям.</em>" data-en="Built with<br>curiosity and<br><em>care for detail.</em>">Разработка<br>с интересом<br><em>к деталям.</em></h2></div><div class="about-copy reveal delay-1"><p class="about-lead" data-ru="Я Данил Сухомлинов — студент IT-специальности и начинающий разработчик. Развиваюсь в веб- и мобильной разработке, создаю учебные и личные проекты." data-en="I'm Danil Sukhomlinov, an IT student and junior developer focused on web and mobile development through personal and educational projects.">Я Данил Сухомлинов — студент IT-специальности и начинающий разработчик. Развиваюсь в веб- и мобильной разработке, создаю учебные и личные проекты.</p><p data-ru="Мне интересны разработка интерфейсов, серверная логика, базы данных и интеграции внешних сервисов. Самостоятельно изучаю документацию, разбираюсь в ошибках и стараюсь доводить задачи до рабочего результата." data-en="I'm interested in interfaces, backend logic, databases and third-party integrations. I learn from documentation, troubleshoot issues and work to bring tasks to a functioning result.">Мне интересны разработка интерфейсов, серверная логика, базы данных и интеграции внешних сервисов. Самостоятельно изучаю документацию, разбираюсь в ошибках и стараюсь доводить задачи до рабочего результата.</p>
+          <div class="skills"><span>HTML / CSS</span><span>JavaScript</span><span>React</span><span>TypeScript</span><span>Node.js</span><span>PHP</span><span>MySQL</span><span>MongoDB</span><span>Flutter</span><span>Firebase</span><span>Git</span></div>
+          <div class="achievements"><div><strong>III место</strong><span data-ru="Конкурс проектов «Монетизация идей» · 2025" data-en="Monetization of Ideas project contest · 2025">Конкурс проектов «Монетизация идей» · 2025</span></div><div><strong>100%</strong><span data-ru="Грант ректора МЭТУ на весь период обучения · 2025" data-en="METU rector's scholarship for the full study period · 2025">Грант ректора МЭТУ на весь период обучения · 2025</span></div><div><strong>2026</strong><span data-ru="Сертификат за участие в Aqmola Power" data-en="Aqmola Power participation certificate">Сертификат за участие в Aqmola Power</span></div></div>
+        </div></div></section>
+
+    <section class="contact section" id="contact"><div class="container contact-panel reveal"><div class="contact-orb"></div><span class="kicker">04 / LET'S TALK</span><h2 data-ru="Есть идея?<br><em>Давайте обсудим.</em>" data-en="Have an idea?<br><em>Let's make it real.</em>">Есть идея?<br><em>Давайте обсудим.</em></h2><p data-ru="Расскажите, что хотите создать. Обсудим задачу, возможные решения и с чего лучше начать." data-en="Tell me what you'd like to build. We'll discuss the task, possible solutions and the best way to start.">Расскажите, что хотите создать. Обсудим задачу, возможные решения и с чего лучше начать.</p><div class="contact-actions"><a class="btn btn-white" href="https://t.me/barsikmachi" target="_blank" rel="noreferrer"><span>Написать в Telegram</span><b>↗</b></a><a class="contact-secondary social-link" href="https://www.instagram.com/rumyanex/" target="_blank" rel="noreferrer"><span class="social-icon">◎</span> Instagram · @rumyanex ↗</a><a class="contact-secondary" href="https://github.com/Teezya" target="_blank" rel="noreferrer">GitHub ↗</a></div><div class="contact-social-note">Обычно отвечаю в Telegram или Instagram</div></div></section>
+  </main>
+
+  <footer class="footer"><div class="container footer-inner"><a class="brand brand-symbol-only" href="#top" aria-label="На главную"><img class="brand-symbol" src="assets/thorn-mark.svg" alt="" /></a><span>© 2026 DANIL SUKHOMLINOV</span><div class="footer-socials"><a href="https://t.me/barsikmachi" target="_blank" rel="noreferrer">Telegram ↗</a><a href="https://www.instagram.com/rumyanex/" target="_blank" rel="noreferrer">Instagram ↗</a></div><a href="#top" class="back-top" data-ru="Наверх ↑" data-en="Back to top ↑">Наверх ↑</a></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
