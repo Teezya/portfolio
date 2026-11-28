@@ -1,11 +1,20 @@
-# Danil — Portfolio
-Static responsive portfolio. Open `index.html` locally.
-## Deploy to GitHub Pages
-Upload the contents of this folder to the repository root, then enable Settings → Pages → Deploy from a branch → `main` → `/ (root)`.
-## Links
-- Telegram: https://t.me/barsikmachi
-- Instagram: https://www.instagram.com/rumyanex/
-- GitHub: https://github.com/Teezya
-## Project status
-Modo Testing: implemented project, as confirmed by its owner.
-Qolday and Atelier: concept projects. Their images are presentation visuals.
+# RUMYAN1X — портфолио веб-разработчика
+
+Статический сайт на HTML, CSS и JavaScript. Сборка не требуется.
+
+## Страницы
+- `index.html` — основное портфолио.
+- `reviews.html` — отдельная страница отзывов. Форма подготавливает текст отзыва, копирует его и открывает Telegram; публикация вручную после согласования.
+
+## Локальный запуск
+Запустите `python -m http.server 8000` из этой папки и откройте `http://localhost:8000`.
+
+## GitHub Pages
+Загрузите содержимое этой папки в корень репозитория `Teezya/portfolio`, затем Settings → Pages → Deploy from a branch → `main` → `/(root)`.
+
+## Материалы и достоверность
+Логотип основан на предоставленном автором изображении и встроен как фирменный знак. Фото автора добавлено в hero. Modo Testing обозначен как реализованный проект; Qolday и Atelier — концепции. Реальные отзывы пока не добавлены.
+
+
+## Отзывы и модерация
+См. `SUPABASE-SETUP.md`. Таблицы и RLS-политики находятся в `supabase-schema.sql`; публичная конфигурация — `supabase-config.js`. Админ-панель: `admin.html`.
